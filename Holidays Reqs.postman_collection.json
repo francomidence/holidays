@@ -1,0 +1,135 @@
+{
+	"info": {
+		"_postman_id": "8f086b24-875f-409b-9b83-be6471f3cd12",
+		"name": "Holidays Reqs",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "8978099",
+		"_collection_link": "https://pisto-dev.postman.co/workspace/Team-Workspace~061e0e35-e517-4694-8781-1d9f794353a4/collection/8978099-8f086b24-875f-409b-9b83-be6471f3cd12?action=share&source=collection_link&creator=8978099"
+	},
+	"item": [
+		{
+			"name": "Get Holidays",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:8080/api/v1/holidays",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8080",
+					"path": [
+						"api",
+						"v1",
+						"holidays"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Get Holidays Filtered",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:8080/api/v1/holidays?type=Religioso&start_date=2025-01-01&end_date=2025-12-31",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8080",
+					"path": [
+						"api",
+						"v1",
+						"holidays"
+					],
+					"query": [
+						{
+							"key": "type",
+							"value": "Religioso"
+						},
+						{
+							"key": "start_date",
+							"value": "2025-01-01"
+						},
+						{
+							"key": "end_date",
+							"value": "2025-12-31"
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Get Holidays xml",
+			"request": {
+				"method": "GET",
+				"header": [
+					{
+						"key": "Accept",
+						"value": "application/xml",
+						"type": "text"
+					}
+				],
+				"url": {
+					"raw": "http://localhost:8080/api/v1/holidays",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8080",
+					"path": [
+						"api",
+						"v1",
+						"holidays"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Get Holidays xml Filtered",
+			"request": {
+				"method": "GET",
+				"header": [
+					{
+						"key": "Accept",
+						"value": "application/xml",
+						"type": "text"
+					}
+				],
+				"url": {
+					"raw": "http://localhost:8080/api/v1/holidays?type&start_date=2025-01-01&end_date=2025-12-31",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8080",
+					"path": [
+						"api",
+						"v1",
+						"holidays"
+					],
+					"query": [
+						{
+							"key": "type",
+							"value": null
+						},
+						{
+							"key": "start_date",
+							"value": "2025-01-01"
+						},
+						{
+							"key": "end_date",
+							"value": "2025-12-31"
+						}
+					]
+				}
+			},
+			"response": []
+		}
+	]
+}
